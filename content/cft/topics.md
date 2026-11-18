@@ -7,6 +7,6 @@ subtitle: ""
 active: true
 ---
 
-Tutorial submissions are encouraged for any topic aligned with the areas of interest outlined in ACM REP 2026 [Call for Papers](/2026/cfp/#topics).
+Tutorial submissions are encouraged for any topic aligned with the areas of interest outlined in ACM REP 2027 [Call for Papers](/2027/cfp/#topics).
 
 
