@@ -25,7 +25,9 @@ advanced:
   css_class: 
 ---
 
-The 2027 ACM Conference on Reproducibility and Replicability (ACM REP '27) aims to bring together experts and practitioners engaged in the advancement and conduct of reproducible science in computing disciplines. The first-of-its-kind conference will serve as a premier forum for the exchange and presentation of the concepts, tools, techniques, practice and state-of-art in reproducible science. The conference committee invites tutorials related to reproducibility and independent verification. 
+The 2027 ACM Conference on Reproducibility and Replicability (ACM REP '27) aims to bring together experts and practitioners engaged in the advancement and conduct of reproducible science in computing disciplines. The first-of-its-kind conference will serve as a premier forum for the exchange and presentation of the concepts, tools, techniques, practice and state-of-art in reproducible science. 
+
+The conference committee invites half-day or full-day hands-on tutorials related to reproducibility and independent verification. 
 
 {{< cta cta_text="Important Dates" cta_link="#deadlines" cta_new_tab="false" >}}
 <!-- {{< cta cta_text="Submissions closed" cta_link="" cta_new_tab="false" >}} -->
