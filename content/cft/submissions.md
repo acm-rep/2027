@@ -4,14 +4,18 @@ headless: true # This file represents a page section.
 weight: 30 # Order that this section will appear.
 title: "Submission Guidelines"
 subtitle: ""
-active: false
+active: true
 ---
+{{< callout warning >}}
+This CFT is a draft, and subject to change before it is officially announced.
+{{< /callout >}}
 
-Tutorial proposals should be submitted in PDF format to: [A.Voulimeneas@tudelft.nl](mailto:A.Voulimeneas@tudelft.nl)  
+Tutorial proposals should be submitted in PDF format to: [aydini@farmingdale.edu](mailto:aydini@farmingdale.edu)  
 
 The authors should follow the single-column ACM format (see [acmsmall](https://www.overleaf.com/latex/templates/association-for-computing-machinery-acm-large-1-column-format-template/fsyrjmfzcwyy)).  
 
-{{< cta cta_text="Submissions closed" cta_link="" cta_new_tab="false" >}}
+<!-- {{< cta cta_text="Submissions closed" cta_link="" cta_new_tab="false" >}} -->
+
 
 ### Proposal Information
 
@@ -53,12 +57,12 @@ All submitted tutorial proposals will be evaluated based on the following criter
 At least one author of each accepted tutorial is required to register for the conference. 
 {{% /callout %}}
 
-{{< cta cta_text="Submissions closed" cta_link="" cta_new_tab="false" >}} 
+<!-- {{< cta cta_text="Submissions closed" cta_link="" cta_new_tab="false" >}} -->
 
 ### Tutorial Chair
-Alex Voulimeneas (TU Delft)
+Ilknur Aydin (Farmingdale State College, SUNY)
 
 ### Contact Information
-For questions and more details, please contact the tutorial organizers at [acmrep25-info-group@ucsc.edu](mailto:acmrep25-info-group@ucsc.edu).
+For questions and more details, please contact the tutorial organizers at [acmrep27-info-group@ucsc.edu](mailto:acmrep27-info-group@ucsc.edu).
 
 
