@@ -4,7 +4,7 @@ headless: true # This file represents a page section.
 weight: 40 # Order that this section will appear.
 title: "Important Dates"
 subtitle: ""
-active: true
+active: false
 ---
 <span style=color:grey>Tutorial submission: March 15, 2027, 23:59 AOE</span>  
 <span style=color:grey>Notification of acceptance: April 15, 2027</span>  

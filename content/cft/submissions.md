@@ -4,7 +4,7 @@ headless: true # This file represents a page section.
 weight: 30 # Order that this section will appear.
 title: "Submission Guidelines"
 subtitle: ""
-active: true
+active: false
 ---
 {{< callout warning >}}
 This CFT is a draft, and subject to change before it is officially announced.
