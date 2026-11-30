@@ -57,7 +57,7 @@ All submitted tutorial proposals will be evaluated based on the following criter
 At least one author of each accepted tutorial is required to register for the conference. 
 {{% /callout %}}
 
-{{< cta cta_text="Submissions closed" cta_link="" cta_new_tab="false" >}} 
+<!-- {{< cta cta_text="Submissions closed" cta_link="" cta_new_tab="false" >}} -->
 
 ### Tutorial Chair
 Ilknur Aydin (Farmingdale State College, SUNY)
