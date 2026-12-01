@@ -10,57 +10,68 @@ active: true
 This CFT is a draft, and subject to change before it is officially announced.
 {{< /callout >}}
 
-Tutorial proposals should be submitted in PDF format to: [aydini@farmingdale.edu](mailto:aydini@farmingdale.edu)  
-
-The authors should follow the single-column ACM format (see [acmsmall](https://www.overleaf.com/latex/templates/association-for-computing-machinery-acm-large-1-column-format-template/fsyrjmfzcwyy)).  
-
 <!-- {{< cta cta_text="Submissions closed" cta_link="" cta_new_tab="false" >}} -->
 
 
-### Proposal Information
+### Proposal Format and Submission
 
-- Title and abstract of the tutorial.
-- Name, email address, affiliation and brief professional biography of the tutorial instructor(s).
-- Tutorial description:
-    - Learning Objectives: Clearly state the tutorial’s key learning outcomes and explicitly describe their relevance to the goals and themes of ACM REP 2026.
-    - Intended Audience: Clearly indicate the targeted proficiency level (Introductory, Intermediate, or Advanced).
-    - Audience Prerequisites: Specify required knowledge and skills clearly. Provide a brief tutorial outline highlighting key sections, with particular emphasis on hands-on practical sessions.
-    - Tutorial Delivery: Clearly outline your strategies for actively engaging the audience throughout the tutorial. Examples include interactive coding demonstrations using Jupyter notebooks, panel discussions, live audience polling through platforms like Mentimeter, and structured group discussions on focused micro-topics. Tutorials relying solely on slides for the entire duration (e.g., three hours) will not be accepted, as they do not foster meaningful learning or participation.
-- Tutorial length: number of hours, e.g. 3 hours (half day) or 6 hours (full day)
-- Any special equipment/software needs for the tutorial.
-- The proposal description must not exceed two pages in length.
+- Proposals must be submitted as a single PDF using the single-column ACM format ([acmsmall](https://www.overleaf.com/latex/templates/association-for-computing-machinery-acm-large-1-column-format-template/fsyrjmfzcwyy)) to: [aydini@farmingdale.edu](mailto:aydini@farmingdale.edu).  
+- The proposal body is limited to **max. two pages**. One additional page may be used **only** for references and instructor biographies.
 
-### Tutorial Online Presence
-Accepted tutorials will be required to prepare a web page containing detailed information about the tutorial content, schedule and organization. Tutorial organizers are also responsible for the timely production and distribution of all material to be used during the tutorial (slides, notes, technical articles, etc.). In the case of a hands-on tutorial requiring software, it is strongly recommended that organizers place any software prerequisites online for participants to download and install before the start of the tutorial. 
+### Proposal Contents
 
-### Tutorial Format
-We encourage tutorial proponents to decide and motivate if and why their tutorial works (only) in an in-person, hybrid, or online format. 
+Each proposal must include the following:
+
+1. **Title and abstract.** A plain-text abstract of at most 250 words with no citations.  
+2. **Instructors.** Name, affiliation, and email address of each instructor (list each instructor individually, not group aliases), with a brief biography that highlights both subject expertise and teaching or training experience.  
+3. **Motivation and relevance.** Why the topic matters now and how it relates to the goals and themes of ACM REP 2027 (reproducibility, replicability, transparency, and the tools and practices that support them).  
+4. **Learning objectives.** Three to five concrete outcomes describing what participants will be able to do after the tutorial.  
+5. **Intended audience and level.** The target proficiency level (Introductory, Intermediate, or Advanced) and the primary audience (e.g., researchers, students, artifact evaluators, research software engineers, educators).  
+6. **Prerequisites.** The knowledge, skills, and software participants need before attending.  
+7. **Outline and engagement strategy.** An outline of the tutorial and how participants will be actively engaged, including its hands-on or interactive elements. **Tutorials that rely solely on slides for the entire session will not be accepted.**  
+8. **Length and format.** The tutorial length (3 hours for a half day or 6 hours for a full day). Assume the tutorial will be offered in a **hybrid** format; if it has to be **in-person only** or **online only**, please provide a justification.  
+9. **Capacity and logistics.** The expected number of participants and the maximum capacity. Conference organizers will provide the basic logistics; list any specialized equipment or software needed.  
+10. **Materials and reproducibility plan.** How tutorial materials will be shared and kept usable after the event: public repository, environment specification (e.g., container image, `requirements.txt`, Nix or Conda environment), open license, and a persistent identifier (e.g., a Zenodo DOI) where possible.  
+11. **Prior offerings.** If the tutorial (or a version of it) has been offered before, list where and when, and the approximate attendance. We welcome repeats.
+
+### Tutorial Materials and Online Presence
+
+Accepted tutorials must prepare a web page with detailed information about the tutorial content, schedule, and organization. Instructors are responsible for producing and distributing all tutorial materials (slides, notes, notebooks, datasets, etc.) on time.
+
+Because ACM REP is a venue about reproducibility, we expect tutorial materials themselves to be reproducible:
+
+- Materials should be publicly available under an open license.  
+- Hands-on tutorials must publish software prerequisites and setup instructions **before** the conference so that participants can install and test them in advance. A ready-to-run environment (e.g., a container image or cloud notebook) is strongly encouraged.
 
 ### Evaluation Criteria
-The decision on acceptance or rejection of tutorial proposals will be made on the basis of the overall quality of the proposal and its appeal to a reasonable fraction of the ACM REP community.
 
-In particular, tutorials are encouraged to consider the following guidelines:
-- The research topic falls in the general scope of the conference.
-- There is a clear focus on a specific technology, problem or application.
-- There is an anticipation of a sufficiently large community interested in the topic.
-- There is a concrete plan for the tutorial format including exercises or other types of hands-on work.
+Proposals will be evaluated on the overall quality of the proposal and its value to the ACM REP community. Reviewers will consider:
 
-All submitted tutorial proposals will be evaluated based on the following criteria:
-- ability of the tutorial to contribute to strengthening the ACM REP community;
-- clarity and quality of the tutorial, which should emerge from its description;
-- good organization, as appearing from the outline;
-- the value of any materials released with the tutorial for the community;
-- preference will be given to tutorials that favor audience engagement and interactive content;
-- background/experience of tutorial instructor(s) in teaching the target topics.
+- **Relevance and timeliness:** Is the topic within the scope of ACM REP, clearly focused on a specific technology, problem, or practice, and of interest to a sufficiently large part of the community?  
+- **Learning objectives and organization:** Are the outcomes clear, and does the outline show a well-structured tutorial that fits the proposed length?  
+- **Hands-on engagement:** Does the tutorial include an appropriate amount of hands-on, interactive work that is clearly described and planned?  
+- **Materials and reproducibility:** Will the materials be openly available, runnable, and valuable to the community beyond the tutorial itself?  
+- **Instructor expertise:** Do the instructors have the subject expertise and teaching experience to deliver the tutorial successfully?  
+- **Accuracy of the proposal:** Are all cited references genuine and accurately reported?
 
-{{% callout info %}}
-At least one author of each accepted tutorial is required to register for the conference. 
-{{% /callout %}}
+For tutorials that repeat or extend a previous offering, past attendance and feedback are also encouraged.
+
+### Review Process
+
+Proposals undergo **single-anonymous review**: reviewers will see author names and affiliations. Reviewers rate each proposal, and the Tutorial Chair(s) select the final slate of tutorials, considering reviewer recommendations as well as balance of topics, levels, and available capacity. **There is no rebuttal period, and all decisions are final.**
+
+### Use of Generative AI and Citations
+
+Authors are responsible for the accuracy of their proposals, in line with the [ACM Policy on Authorship](https://www.acm.org/publications/policies/new-acm-policy-on-authorship). All cited references must be genuine and accurately reported. Proposals that contain fabricated or hallucinated references will be rejected.
+
+### Registration and Attendance
+
+{{% callout info %}} At least one instructor of each accepted tutorial must register for the conference and deliver the tutorial. For in-person tutorials, at least one instructor must attend in person; for online and hybrid tutorials, instructors may present remotely. {{% /callout %}}
 
 <!-- {{< cta cta_text="Submissions closed" cta_link="" cta_new_tab="false" >}} -->
 
 ### Tutorial Chair
-Ilknur Aydin (Farmingdale State College, SUNY)
+<a href="https://www.farmingdale.edu/faculty/?fid=45">ilknur Aydin (Farmingdale State College, SUNY)</a>
 
 ### Contact Information
 For questions and more details, please contact the tutorial organizers at [acmrep27-info-group@ucsc.edu](mailto:acmrep27-info-group@ucsc.edu).
