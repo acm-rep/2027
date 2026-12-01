@@ -32,6 +32,4 @@ The conference committee invites half-day or full-day hands-on tutorials related
 {{< cta cta_text="Important Dates" cta_link="#deadlines" cta_new_tab="false" >}}
 <!-- {{< cta cta_text="Submissions closed" cta_link="" cta_new_tab="false" >}} -->
 
-<!-- The ACM REP conference series is associated with the [ACM Emerging Interest Group for Reproducibility and Replicability](https://reproducibility.acm.org/) (see [here](https://acm-rep.github.io/history) for ACM REP's history). -->
-
 **Table of Contents:** [Topics of Interest](#topics) | [Submission Guidelines](#submissions) | [**Important Dates**](#deadlines)
