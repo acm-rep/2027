@@ -13,7 +13,7 @@ This CFT is a draft, and subject to change before it is officially announced.
 <!-- {{< cta cta_text="Submissions closed" cta_link="" cta_new_tab="false" >}} -->
 
 
-### Proposal Format ad Submission
+### Proposal Format and Submission
 
 - Proposals must be submitted as a single PDF using the single-column ACM format ([acmsmall](https://www.overleaf.com/latex/templates/association-for-computing-machinery-acm-large-1-column-format-template/fsyrjmfzcwyy)) to: [aydini@farmingdale.edu](mailto:aydini@farmingdale.edu).  
 - The proposal body is limited to **max. two pages**. One additional page may be used **only** for references and instructor biographies.
