@@ -8,7 +8,7 @@ active: true
 ---
 
 Abstract submission (Long and Short): **<span style=color:blue>February 17, 2027</span>**  
-Paper submission (Long and Short): February 24, 2027  
+Paper submission (Long and Short): **<span style=color:blue>February 24, 2027</span>**  
 Notification of acceptance: April 20, 2027  
 Camera-ready copy: June 9, 2027  
 Author registration close: June 25, 2027  
