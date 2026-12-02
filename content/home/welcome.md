@@ -26,8 +26,8 @@ advanced:
   css_class: hero-contrast
 ---
 
-{{< cta cta_text="Call for Papers" cta_link="cfp" >}}  
-{{< cta cta_text="Call for Tutorials" cta_link="cft" >}}  
-{{< cta cta_text="Call for Artifacts" cta_link="cfa" >}}  
+{{< cta cta_text="Call for Papers due 2/17/27 (abstracts), 2/24/27 (papers)" cta_link="cfp" >}}  
+{{< cta cta_text="Call for Tutorials due 3/15/27" cta_link="cft" >}}  
+{{< cta cta_text="Call for Artifacts due 4/30/27" cta_link="cfa" >}}  
 
 **Contact**: [acmrep27-info-group@ucsc.edu](mailto:acmrep27-info-group@ucsc.edu)
