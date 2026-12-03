@@ -6,9 +6,6 @@ title: "Submission Guidelines"
 subtitle: ""
 active: true
 ---
-{{< callout warning >}}
-This CFT is a draft, and subject to change before it is officially announced.
-{{< /callout >}}
 
 <!-- {{< cta cta_text="Submissions closed" cta_link="" cta_new_tab="false" >}} -->
 
