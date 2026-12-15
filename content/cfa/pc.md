@@ -28,4 +28,4 @@ Nominees should provide:
 - Any previous artifact evaluation or relevant research experience.
 - Their availability during the evaluation period and any constraints on the artifacts or resources they can work with. -->
 
-Nomination form: **TBD**.
+[Submit a nomination or self-nomination](https://forms.gle/ZVNS9vENMMAU5Bnk7).
