@@ -7,6 +7,11 @@ active: true
 design:
   columns: "2"
 ---
+
+{{% callout note %}}
+[Nominations](#pc) for the Artifact Evaluation Committee (AEC) are now open!
+{{% /callout %}}
+
 The artifact evaluation process provides an opportunity for authors to receive feedback and improve their artifacts before the final version is archived. It follows the paper acceptance and covers artifacts accompanying both long and short papers. 
 
 We encourage authors to begin preparing their artifacts early and contact the Artifact Evaluation Committee (AEC) chair if they anticipate difficulties with submission. 
