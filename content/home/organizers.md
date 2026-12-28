@@ -20,7 +20,7 @@ active: true
 [Mary Ogunmola (University of Utah)](https://maryogunmola.com/)  
 
 ## Tutorial Chair
-[ilknur Aydin (SUNY Farmingdale)](https://www.farmingdale.edu/faculty/?fid=45")  
+[ilknur Aydin (SUNY Farmingdale)](https://www.farmingdale.edu/faculty/?fid=45)  
 
 ## Local Arrangements Chairs
 [Robert Ricci (University of Utah)](https://ricci.io)  
