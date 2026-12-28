@@ -12,7 +12,7 @@ active: true
 
 ### Proposal Format and Submission
 
-- Proposals must be submitted as a single PDF using the single-column ACM format ([acmsmall](https://www.overleaf.com/latex/templates/association-for-computing-machinery-acm-large-1-column-format-template/fsyrjmfzcwyy)) to: [aydini@farmingdale.edu](mailto:aydini@farmingdale.edu).  
+- Proposals must be submitted to [aydini@farmingdale.edu](mailto:aydini@farmingdale.edu)as a single PDF using the single-column ACM format ([acmsmall](https://www.overleaf.com/latex/templates/association-for-computing-machinery-acm-large-1-column-format-template/fsyrjmfzcwyy))
 - The proposal body is limited to **max. two pages**. One additional page may be used **only** for references and instructor biographies.
 
 ### Proposal Contents
@@ -68,7 +68,7 @@ Authors are responsible for the accuracy of their proposals, in line with the [A
 <!-- {{< cta cta_text="Submissions closed" cta_link="" cta_new_tab="false" >}} -->
 
 ### Tutorial Chair
-<a href="https://www.farmingdale.edu/faculty/?fid=45">ilknur Aydin (Farmingdale State College, SUNY)</a>
+<a href="https://www.farmingdale.edu/faculty/?fid=45">ilknur Aydin (SUNY Farmingdale)</a>
 
 ### Contact Information
 For questions and more details, please contact the tutorial organizers at [acmrep27-info-group@ucsc.edu](mailto:acmrep27-info-group@ucsc.edu).
