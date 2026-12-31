@@ -12,7 +12,7 @@ active: true
 
 ### Proposal Format and Submission
 
-- Proposals must be submitted to [aydini@farmingdale.edu](mailto:aydini@farmingdale.edu)as a single PDF using the single-column ACM format ([acmsmall](https://www.overleaf.com/latex/templates/association-for-computing-machinery-acm-large-1-column-format-template/fsyrjmfzcwyy))
+- Proposals must be submitted to [aydini@farmingdale.edu](mailto:aydini@farmingdale.edu) as a single PDF using the single-column ACM format ([acmsmall](https://www.overleaf.com/latex/templates/association-for-computing-machinery-acm-large-1-column-format-template/fsyrjmfzcwyy))
 - The proposal body is limited to **max. two pages**. One additional page may be used **only** for references and instructor biographies.
 
 ### Proposal Contents
